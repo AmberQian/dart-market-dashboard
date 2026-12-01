@@ -14,11 +14,11 @@ DART 不是预测器，而是一个坐标系：
 <!-- DART_TABLE_START -->
 | Axis | Metric | Latest | Score | Status | Source |
 |---|---|---:|---:|---|---|
-| D | Discount Rate | 10Y 4.85% / Real 10Y 2.73% | 88/100 | Stress | FRED DGS10 2026-11-25; DFII10 2026-11-25 |
+| D | Discount Rate | 10Y 4.50% / Real 10Y 2.10% | 57/100 | Watch | FRED DGS10 fallback 2026-12-01; DFII10 fallback 2026-12-01 |
 | A | AI Capex Cycle | Index 72/100 / YoY 34% | 32/100 | Calm | Manual metrics as of 2026-06-06 |
-| R | Risk Premium | VIX 26.80 / BAA10Y 1.61% | 39/100 | Calm | FRED VIXCLS 2026-11-26; BAA10Y 2026-11-24 |
-| T | Tech Narrative Half-Life | 30d AI media mentions 25,000 | 65/100 | Watch | GDELT 2.0 fallback 2026-11-29 |
-| Market | Risk Asset Tape | Nasdaq 24,130 / BTC $60,596 | 63/100 | Watch | FRED NASDAQCOM 2026-11-27; CoinGecko BTC 2026-11-29 |
+| R | Risk Premium | VIX 18.00 / BAA10Y 2.20% | 31/100 | Calm | FRED VIXCLS fallback 2026-12-01; BAA10Y fallback 2026-12-01 |
+| T | Tech Narrative Half-Life | 30d AI media mentions 25,000 | 65/100 | Watch | GDELT 2.0 fallback 2026-12-01 |
+| Market | Risk Asset Tape | Nasdaq 21,000 / BTC $59,381 | 44/100 | Watch | FRED NASDAQCOM fallback 2026-12-01; CoinGecko BTC 2026-12-01 |
 <!-- DART_TABLE_END -->
 
 ## Quadrant
@@ -26,7 +26,7 @@ DART 不是预测器，而是一个坐标系：
 <!-- DART_QUADRANT_START -->
 **Quadrant I: High Rate + Strong Narrative**: Bubble carnival conditions.
 
-Updated: 2026-11-29T19:20:32+00:00
+Updated: 2026-12-01T00:07:47+00:00
 <!-- DART_QUADRANT_END -->
 
 ## How It Updates
