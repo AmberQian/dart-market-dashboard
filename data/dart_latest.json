@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T00:07:47+00:00",
+  "updated_at": "2026-12-02T09:04:20+00:00",
   "quadrant": {
     "name": "Quadrant I: High Rate + Strong Narrative",
     "interpretation": "Bubble carnival conditions."
@@ -8,10 +8,10 @@
     {
       "key": "D",
       "label": "Discount Rate",
-      "value": "10Y 4.50% / Real 10Y 2.10%",
-      "score": 56.90476190476191,
+      "value": "10Y 4.93% / Real 10Y 2.78%",
+      "score": 90.85714285714285,
       "direction": "Higher score = higher valuation pressure",
-      "source": "FRED DGS10 fallback 2026-12-01; DFII10 fallback 2026-12-01",
+      "source": "FRED DGS10 2026-11-30; DFII10 2026-11-30",
       "note": "DCF denominator pressure."
     },
     {
@@ -26,10 +26,10 @@
     {
       "key": "R",
       "label": "Risk Premium",
-      "value": "VIX 18.00 / BAA10Y 2.20%",
-      "score": 30.65789473684211,
+      "value": "VIX 21.96 / BAA10Y 1.56%",
+      "score": 25.078947368421055,
       "direction": "Higher score = lower market risk appetite",
-      "source": "FRED VIXCLS fallback 2026-12-01; BAA10Y fallback 2026-12-01",
+      "source": "FRED VIXCLS 2026-11-30; BAA10Y 2026-11-27",
       "note": "Market fear plus credit spread stress."
     },
     {
@@ -38,16 +38,16 @@
       "value": "30d AI media mentions 25,000",
       "score": 64.5847063924728,
       "direction": "Higher score = crowded or aging narrative",
-      "source": "GDELT 2.0 fallback 2026-12-01",
+      "source": "GDELT 2.0 fallback 2026-12-02",
       "note": "Proxy for narrative saturation, not a truth oracle."
     },
     {
       "key": "Market",
       "label": "Risk Asset Tape",
-      "value": "Nasdaq 21,000 / BTC $59,381",
-      "score": 43.78132832080201,
+      "value": "Nasdaq 24,800 / BTC $59,973",
+      "score": 57.96804511278195,
       "direction": "Context only",
-      "source": "FRED NASDAQCOM fallback 2026-12-01; CoinGecko BTC 2026-12-01",
+      "source": "FRED NASDAQCOM 2026-12-01; CoinGecko BTC 2026-12-02",
       "note": "Cross-market context for the table."
     }
   ]
