@@ -1,6 +1,6 @@
 key,label,value,score,direction,source,note
-D,Discount Rate,10Y 4.93% / Real 10Y 2.78%,90.85714285714285,Higher score = higher valuation pressure,FRED DGS10 2026-11-30; DFII10 2026-11-30,DCF denominator pressure.
+D,Discount Rate,10Y 5.06% / Real 10Y 2.88%,94.57142857142856,Higher score = higher valuation pressure,FRED DGS10 2026-12-01; DFII10 2026-12-01,DCF denominator pressure.
 A,AI Capex Cycle,Index 72/100 / YoY 34%,32.09090909090909,Higher score = weaker capex confirmation,Manual metrics as of 2026-06-06,0-100 score. Update after MSFT/GOOGL/META/AMZN earnings using capex growth and capex/revenue trend.
-R,Risk Premium,VIX 21.96 / BAA10Y 1.56%,25.078947368421055,Higher score = lower market risk appetite,FRED VIXCLS 2026-11-30; BAA10Y 2026-11-27,Market fear plus credit spread stress.
-T,Tech Narrative Half-Life,"30d AI media mentions 25,000",64.5847063924728,Higher score = crowded or aging narrative,GDELT 2.0 fallback 2026-12-02,"Proxy for narrative saturation, not a truth oracle."
-Market,Risk Asset Tape,"Nasdaq 24,800 / BTC $59,973",57.96804511278195,Context only,FRED NASDAQCOM 2026-12-01; CoinGecko BTC 2026-12-02,Cross-market context for the table.
+R,Risk Premium,VIX 19.26 / BAA10Y 1.56%,17.973684210526322,Higher score = lower market risk appetite,FRED VIXCLS 2026-12-01; BAA10Y 2026-12-01,Market fear plus credit spread stress.
+T,Tech Narrative Half-Life,"30d AI media mentions 25,000",64.5847063924728,Higher score = crowded or aging narrative,GDELT 2.0 fallback 2026-12-03,"Proxy for narrative saturation, not a truth oracle."
+Market,Risk Asset Tape,"Nasdaq 24,689 / BTC $51,856",56.27255639097744,Context only,FRED NASDAQCOM 2026-12-02; CoinGecko BTC 2026-12-03,Cross-market context for the table.
