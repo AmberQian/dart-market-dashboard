@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T19:20:01+00:00",
+  "updated_at": "2026-12-06T19:20:11+00:00",
   "quadrant": {
     "name": "Quadrant I: High Rate + Strong Narrative",
     "interpretation": "Bubble carnival conditions."
@@ -38,16 +38,16 @@
       "value": "30d AI media mentions 25,000",
       "score": 64.5847063924728,
       "direction": "Higher score = crowded or aging narrative",
-      "source": "GDELT 2.0 fallback 2026-12-05",
+      "source": "GDELT 2.0 fallback 2026-12-06",
       "note": "Proxy for narrative saturation, not a truth oracle."
     },
     {
       "key": "Market",
       "label": "Risk Asset Tape",
-      "value": "Nasdaq 24,187 / BTC $43,391",
+      "value": "Nasdaq 24,187 / BTC $46,037",
       "score": 55.00563909774436,
       "direction": "Context only",
-      "source": "FRED NASDAQCOM 2026-12-04; CoinGecko BTC 2026-12-05",
+      "source": "FRED NASDAQCOM 2026-12-04; CoinGecko BTC 2026-12-06",
       "note": "Cross-market context for the table."
     }
   ]
