@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T00:33:22+00:00",
+  "updated_at": "2026-12-08T22:26:38+00:00",
   "quadrant": {
     "name": "Quadrant I: High Rate + Strong Narrative",
     "interpretation": "Bubble carnival conditions."
@@ -8,10 +8,10 @@
     {
       "key": "D",
       "label": "Discount Rate",
-      "value": "10Y 5.01% / Real 10Y 2.90%",
+      "value": "10Y 5.01% / Real 10Y 2.89%",
       "score": 93.14285714285714,
       "direction": "Higher score = higher valuation pressure",
-      "source": "FRED DGS10 2026-12-04; DFII10 2026-12-04",
+      "source": "FRED DGS10 2026-12-07; DFII10 2026-12-07",
       "note": "DCF denominator pressure."
     },
     {
@@ -26,10 +26,10 @@
     {
       "key": "R",
       "label": "Risk Premium",
-      "value": "VIX 21.67 / BAA10Y 1.52%",
-      "score": 23.315789473684216,
+      "value": "VIX 23.26 / BAA10Y 1.56%",
+      "score": 28.5,
       "direction": "Higher score = lower market risk appetite",
-      "source": "FRED VIXCLS 2026-12-04; BAA10Y 2026-12-03",
+      "source": "FRED VIXCLS 2026-12-07; BAA10Y 2026-12-04",
       "note": "Market fear plus credit spread stress."
     },
     {
@@ -44,10 +44,10 @@
     {
       "key": "Market",
       "label": "Risk Asset Tape",
-      "value": "Nasdaq 24,187 / BTC $47,146",
-      "score": 58.22932330827068,
+      "value": "Nasdaq 23,826 / BTC $47,374",
+      "score": 60.82142857142857,
       "direction": "Context only",
-      "source": "FRED NASDAQCOM 2026-12-04; CoinGecko BTC 2026-12-08",
+      "source": "FRED NASDAQCOM 2026-12-07; CoinGecko BTC 2026-12-08",
       "note": "Cross-market context for the table."
     }
   ]
